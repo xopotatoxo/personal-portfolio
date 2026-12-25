@@ -35,15 +35,15 @@ const bear: BearData[] = [
     icon: "i-octicon:repo",
     md: [
       {
-        id: "flint",
-        title: "Flint",
+        id: "inventory-management",
+        title: "Inventory Management System",
         file: "markdown/inventory-project.md",
         icon: "i-heroicons-solid:circle-stack",
         excerpt: "A Node.js and MySQL inventory management system...",
         link: "https://github.com/xopotatoxo/InventoryManagementSystem"
       },
       {
-        id: "portfolio-macos",
+        id: "screen-unlock",
         title: "Mission Impossible — Screen Unlock",
         file: "markdown/screen-unlock-project.md",
         icon: "i-ri:gamepad-line",
